@@ -142,7 +142,7 @@ namespace Cattas
             routeLine = lineObj.AddComponent<LineRenderer>();
             routeLine.material = new Material(Shader.Find("Sprites/Default"));
             routeLine.startColor = routeLine.endColor = new Color(1f, 1f, 0.2f, 0.9f);
-            routeLine.widthMultiplier = 3f;
+            routeLine.widthMultiplier = 3f * UI;
             routeLine.sortingOrder = 20;
             var lp = new List<Vector3>();
             for (int i = 0; i < sample.Length; i += 2) lp.Add(new Vector3(sample[i].x, screenH - sample[i].y, 0f));
